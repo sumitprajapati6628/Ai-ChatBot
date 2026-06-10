@@ -1,0 +1,138 @@
+/* Overlay */
+.glass-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(5, 5, 25, 0.6);
+  backdrop-filter: blur(8px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+/* Card */
+.glass-card {
+  width: 380px;
+  padding: 30px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  position: relative;
+  animation: pop 0.3s ease-out;
+}
+
+/* Animations */
+@keyframes pop {
+  from { transform: scale(0.8); opacity: 0; }
+  to   { transform: scale(1); opacity: 1; }
+}
+
+.fade-in {
+  animation: fade 0.4s ease-in;
+}
+
+@keyframes fade {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* Title */
+.title {
+  color: white;
+  font-size: 28px;
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+.subtitle {
+  color: #d7d7d7;
+  margin-bottom: 18px;
+}
+
+/* Inputs */
+.label {
+  color: #eee;
+  text-align: left;
+  width: 100%;
+  display: block;
+  margin-top: 10px;
+}
+
+.input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: white;
+  margin-top: 6px;
+  transition: 0.2s;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #4dd0e1;
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* Button */
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+  background: linear-gradient(135deg, #42a5f5, #1de9b6);
+  border: none;
+  border-radius: 10px;
+  color: #000;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.login-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Switch text */
+.switch-text {
+  color: white;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.switch-text span {
+  color: #4dd0e1;
+  cursor: pointer;
+  font-weight: bold;
+  margin-left: 5px;
+}
+
+/* Error */
+.error-box {
+  margin-top: 15px;
+  color: #ff5252;
+  font-weight: bold;
+}
+
+/* Close Button */
+.close-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  padding: 6px 10px;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+.close-btn:hover {
+  background: rgba(255, 255, 255, 0.35);
+}
